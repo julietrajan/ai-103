@@ -1,0 +1,15 @@
+agent-framework
+agent-framework-a2a
+agent-framework-foundry
+agent-framework-orchestrations>=1.0.1,<2
+azure-ai-projects
+azure-ai-textanalytics>=5.3,<6
+azure-cognitiveservices-speech>=1.47,<2
+azure-identity
+debugpy
+mcp
+python-dotenv
+requests
+starlette
+streamlit
+uvicorn
