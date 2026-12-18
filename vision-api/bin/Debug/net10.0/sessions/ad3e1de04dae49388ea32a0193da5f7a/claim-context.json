@@ -1,0 +1,5 @@
+{
+  "ExtractedContent": "# Artifact: car-accident.png\n\n@TRENDS\n\nSTYL\n\n\n---\n\n# Artifact: Vehicle Insurance Claim Form.pdf\n\nVehicle Insurance Claim Form\n\nClaim Number: CLM-2026-78435\n\nPolicy Number: POL-45892176\n\nCustomer Name: Rajesh Kumar\n\nContact Number: \u002B91 98765 43210\n\nEmail: rajesh.kumar@example.com\n\nVehicle Registration: TN09AB4587\n\nVehicle Make/Model: Hyundai Creta SX\n\nDate of Accident: July 15, 2026\n\nTime of Accident: 08:45 AM\n\nLocation: OMR Road, Chennai\n\nAccident Description\n\nThe insured vehicle was traveling northbound on OMR Road when a two-wheeler suddenly\nentered the lane. The driver applied emergency brakes and collided with a roadside barrier.\n\n\n# Observed Damage\n\n\u00B7 Front bumper damaged\n\n\u00B7 Left headlight broken\n\n\u00B7 Front grille cracked\n\n\u00B7 Minor dent on hood\n\n\u00B7 Paint scratches on left front side\n\n\n# Injuries Reported\n\nNo injuries reported.\n\nThird Party Involvement\n\nNone.\n\nEstimated Repair Cost\n\u20B91,25,000\n",
+  "ContentUnderstandingModel": "prebuilt-layout",
+  "UpdatedAtUtc": "2026-11-16T07:29:37.3697317Z"
+}

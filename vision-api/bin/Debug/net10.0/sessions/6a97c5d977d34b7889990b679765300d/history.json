@@ -1,0 +1,12 @@
+[
+  {
+    "Role": "user",
+    "Text": "Summarize this claim.",
+    "ImageUrl": null
+  },
+  {
+    "Role": "assistant",
+    "Text": "## Answer\nThe extracted content does **not contain usable claim details**. It appears to be an image artifact with only partial text: **\u201C@TRENDS\u201D** and **\u201CSTYL\u201D**. Based on this extraction alone, I cannot summarize the accident, parties involved, damages, date, location, or claim status.\n\n## Evidence from extracted content\n- Artifact name: **\u0060car-accident.png\u0060**\n- Extracted text:\n  - **\u201C@TRENDS\u201D**\n  - **\u201CSTYL\u201D**\n\n## Missing information for adjuster review\n- Claim number\n- Date and time of loss\n- Location of accident\n- Insured/policyholder name\n- Other driver/party information\n- Vehicle details\n- Description of how the accident occurred\n- Damage details\n- Injury information\n- Police report details\n- Photos showing the accident/damage clearly\n- Coverage or liability information\n- Repair estimate or total loss details\n- Any witness statements",
+    "ImageUrl": null
+  }
+]

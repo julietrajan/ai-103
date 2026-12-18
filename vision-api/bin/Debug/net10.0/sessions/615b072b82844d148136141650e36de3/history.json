@@ -1,0 +1,12 @@
+[
+  {
+    "Role": "user",
+    "Text": "Summarize this claim and identify key damages",
+    "ImageUrl": null
+  },
+  {
+    "Role": "assistant",
+    "Text": "## Answer\n\n- **Claim Number:** CLM-2026-78435  \n- **Policy Number:** POL-45892176  \n- **Insured:** Rajesh Kumar  \n- **Vehicle:** Hyundai Creta SX, Registration **TN09AB4587**  \n- **Accident Date/Time:** July 15, 2026 at 08:45 AM  \n- **Location:** OMR Road, Chennai  \n- **Summary:** The insured vehicle was traveling northbound on OMR Road when a two-wheeler suddenly entered the lane. The driver braked hard and the vehicle collided with a roadside barrier.  \n- **Key Damages:**  \n  - Front bumper damaged  \n  - Left headlight broken  \n  - Front grille cracked  \n  - Minor dent on hood  \n  - Paint scratches on left front side  \n- **Injuries:** No injuries reported  \n- **Third Party Involvement:** None  \n- **Estimated Repair Cost:** \u20B91,25,000  \n\n## Evidence from extracted content\n\n- \u201C**Claim Number: CLM-2026-78435**\u201D\n- \u201C**Policy Number: POL-45892176**\u201D\n- \u201C**Customer Name: Rajesh Kumar**\u201D\n- \u201C**Vehicle Registration: TN09AB4587**\u201D\n- \u201C**Vehicle Make/Model: Hyundai Creta SX**\u201D\n- \u201C**Date of Accident: July 15, 2026**\u201D\n- \u201C**Time of Accident: 08:45 AM**\u201D\n- \u201C**Location: OMR Road, Chennai**\u201D\n- \u201C**The insured vehicle was traveling northbound on OMR Road when a two-wheeler suddenly entered the lane. The driver applied emergency brakes and collided with a roadside barrier.**\u201D\n- \u201C**Front bumper damaged**\u201D\n- \u201C**Left headlight broken**\u201D\n- \u201C**Front grille cracked**\u201D\n- \u201C**Minor dent on hood**\u201D\n- \u201C**Paint scratches on left front side**\u201D\n- \u201C**No injuries reported.**\u201D\n- \u201C**Third Party Involvement: None.**\u201D\n- \u201C**Estimated Repair Cost \u20B91,25,000**\u201D\n\n## Missing information for adjuster review\n\n- Photos clearly showing the vehicle damage are **missing** from the extracted content  \n- Police report or incident report details are **missing**  \n- Driver statement beyond the brief accident description is **missing**  \n- Repair estimate breakdown by parts/labor is **missing**  \n- Workshop/garage assessment details are **missing**  \n- Cause verification or witness details are **missing**  \n- Whether the two-wheeler was identified is **missing**  \n- Policy coverage details, deductible, and claim status are **missing**",
+    "ImageUrl": null
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "Role": "user",
+    "Text": "Summarize this claim.",
+    "ImageUrl": null
+  },
+  {
+    "Role": "assistant",
+    "Text": "## Answer\n\nThis is a **vehicle insurance claim** for **Rajesh Kumar** under **policy POL-45892176** and **claim number CLM-2026-78435**.\n\nThe claim concerns a **Hyundai Creta SX** with registration **TN09AB4587** involved in an accident on **July 15, 2026 at 08:45 AM** on **OMR Road, Chennai**. According to the form, a **two-wheeler suddenly entered the lane**, the driver **applied emergency brakes**, and the vehicle **collided with a roadside barrier**.\n\nReported damage includes:\n- Front bumper damaged\n- Left headlight broken\n- Front grille cracked\n- Minor dent on hood\n- Paint scratches on left front side\n\n**No injuries** were reported, and **no third party involvement** is listed.  \nThe **estimated repair cost** is **\u20B91,25,000**.\n\n## Evidence from extracted content\n\n- **Claim Number:** CLM-2026-78435\n- **Policy Number:** POL-45892176\n- **Customer Name:** Rajesh Kumar\n- **Contact Number:** \u002B91 98765 43210\n- **Email:** rajesh.kumar@example.com\n- **Vehicle Registration:** TN09AB4587\n- **Vehicle Make/Model:** Hyundai Creta SX\n- **Date of Accident:** July 15, 2026\n- **Time of Accident:** 08:45 AM\n- **Location:** OMR Road, Chennai\n- **Accident Description:** \u201CThe insured vehicle was traveling northbound on OMR Road when a two-wheeler suddenly entered the lane. The driver applied emergency brakes and collided with a roadside barrier.\u201D\n- **Observed Damage:** Front bumper damaged; Left headlight broken; Front grille cracked; Minor dent on hood; Paint scratches on left front side\n- **Injuries Reported:** No injuries reported\n- **Third Party Involvement:** None\n- **Estimated Repair Cost:** \u20B91,25,000\n\n## Missing information for adjuster review\n\nThe extracted content does **not** provide:\n- Driver statement beyond the brief accident description\n- Police report / FIR details\n- Photos clearly showing vehicle damage (the image artifact does not contain usable damage details)\n- Repair estimate breakdown or workshop details\n- Cause assessment or liability determination\n- Whether the two-wheeler was identified\n- Any witness details\n- Prior damage history\n- Policy coverage details, deductibles, or claim eligibility status",
+    "ImageUrl": null
+  },
+  {
+    "Role": "user",
+    "Text": "What are the key damages identified?",
+    "ImageUrl": null
+  },
+  {
+    "Role": "assistant",
+    "Text": "## Answer\nThe key damages identified are:\n- Front bumper damaged\n- Left headlight broken\n- Front grille cracked\n- Minor dent on hood\n- Paint scratches on the left front side\n\n## Evidence from extracted content\nFrom **Observed Damage** in the claim form:\n- \u201CFront bumper damaged\u201D\n- \u201CLeft headlight broken\u201D\n- \u201CFront grille cracked\u201D\n- \u201CMinor dent on hood\u201D\n- \u201CPaint scratches on left front side\u201D\n\n## Missing information for adjuster review\nMissing from the extracted content:\n- Damage severity for each affected part\n- Whether there is any internal/mechanical damage\n- Whether airbags deployed\n- Repair estimate breakdown by part/labor\n- Supporting inspection/photos clearly showing the damage",
+    "ImageUrl": null
+  }
+]

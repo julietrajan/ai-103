@@ -1,0 +1,4 @@
+streamlit>=1.50,<2
+azure-ai-vision-imageanalysis==1.0.0
+azure-identity>=1.19,<2
+Pillow>=11.1,<13

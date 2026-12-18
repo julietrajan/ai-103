@@ -1,0 +1,12 @@
+[
+  {
+    "Role": "user",
+    "Text": "Describe what is in this image and what actions you recommend.",
+    "ImageUrl": "/api/sessions/a3a95e653a8848f68e01d94b4d0fc538/images/fb925c2e7e7644f9a14a0cb249206f9c.png"
+  },
+  {
+    "Role": "user",
+    "Text": "Is human approval layer needed? Can that be made autonomous?",
+    "ImageUrl": null
+  }
+]

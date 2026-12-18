@@ -1,0 +1,12 @@
+[
+  {
+    "Role": "user",
+    "Text": "Describe what is in this image and what actions you recommend.",
+    "ImageUrl": "/api/sessions/0a7c65e932ba4d1db95942e8d2e6f5ff/images/eca42226425e4d7caf0d0acdad7f57d0.png"
+  },
+  {
+    "Role": "user",
+    "Text": "what hsoting plan suits for azure functions here?",
+    "ImageUrl": null
+  }
+]

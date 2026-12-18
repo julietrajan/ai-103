@@ -1,0 +1,22 @@
+[
+  {
+    "Role": "user",
+    "Text": "What are the key damages identified?",
+    "ImageUrl": null
+  },
+  {
+    "Role": "user",
+    "Text": "Summarize this claim.",
+    "ImageUrl": "/api/sessions/2963d3f49b72437b9dab9723ffff6584/images/45e67f21c21648a7bebd382a8a951601.pdf"
+  },
+  {
+    "Role": "user",
+    "Text": "What are the key damages identified?",
+    "ImageUrl": "/api/sessions/2963d3f49b72437b9dab9723ffff6584/images/1f25322088f24f24ac5d99b3c88e86d0.png"
+  },
+  {
+    "Role": "user",
+    "Text": "What information would an insurance adjuster need to review?",
+    "ImageUrl": null
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "Role": "user",
+    "Text": "What are the key damages identified?",
+    "ImageUrl": null
+  },
+  {
+    "Role": "assistant",
+    "Text": "## Answer\nThe key damages identified are:\n- Front bumper damaged\n- Left headlight broken\n- Front grille cracked\n- Minor dent on hood\n- Paint scratches on left front side\n\n## Evidence from extracted content\nFrom **Observed Damage** in the claim form:\n- \u201CFront bumper damaged\u201D\n- \u201CLeft headlight broken\u201D\n- \u201CFront grille cracked\u201D\n- \u201CMinor dent on hood\u201D\n- \u201CPaint scratches on left front side\u201D\n\n## Missing information for adjuster review\nMissing details include:\n- Severity/extent of each damage item\n- Whether there is any internal/mechanical damage\n- Photos or inspection findings confirming the damage\n- Itemized repair estimate or parts/labor breakdown",
+    "ImageUrl": null
+  }
+]
